@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="beIN SPORTS" tvg-logo="https://i.ibb.co/MDMJXLX8/Be-IN-Sports-logo-2017.png" group-title="All Channels",beIN SPORTS
+https://s4.alajil24.com//bein_sports/index.m3u8?token=315ab5174a1262c6a71d6d4f287c635fb8fc0de1-11c8cb153654b37c2ed63bc3c95cc107-1774287375-1774276575&remote=188.72.41.13
+#EXTINF:-1 tvg-name="beIN SPORTS News" tvg-logo="https://i.ibb.co/8gqVtR79/images-3.jpg" group-title="All Channels",beIN SPORTS News
+https://tv.vodu.me:1995/live/beinsport-news/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 1" tvg-logo="https://i.ibb.co/Q7hq23Fk/Logo-bein-sports-1.png" group-title="All Channels",beIN SPORTS 1
+http://tv.neon-iq.com/Sport1/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 2" tvg-logo="https://i.ibb.co/BKn416J0/be-IN-SPORTS-2.png" group-title="All Channels",beIN SPORTS 2
+http://tv.neon-iq.com/Sport2/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 3" tvg-logo="https://i.ibb.co/gZ8qKfn1/be-IN-SPORTS-3.png" group-title="All Channels",beIN SPORTS 3
+http://tv.neon-iq.com/Sport3/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 4" tvg-logo="https://i.ibb.co/WW8xdhSM/be-IN-SPORTS-4.jpg" group-title="All Channels",beIN SPORTS 4
+http://tv.neon-iq.com/Sport4/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 5" tvg-logo="https://i.ibb.co/C30mNfGb/be-IN-SPORTS-5.webp" group-title="All Channels",beIN SPORTS 5
+http://tv.neon-iq.com/Sport5/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 6" tvg-logo="https://i.ibb.co/Zz0xWXW8/be-IN-SPORTS-6.png" group-title="All Channels",beIN SPORTS 6
+http://tv.neon-iq.com/Sport6/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 7" tvg-logo="https://i.ibb.co/0yqR6gx8/BEIN7.png" group-title="All Channels",beIN SPORTS 7
+http://tv.neon-iq.com/Sport7/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="beIN SPORTS 8" tvg-logo="https://i.ibb.co/99XRr3qf/21515.png" group-title="All Channels",beIN SPORTS 8
+http://tv.neon-iq.com/Sport8/index.fmp4.m3u8
+#EXTINF:-1 tvg-name="thmanyah 1" tvg-logo="https://i.ibb.co/hFYYCdGK/20250824000659.jpg" group-title="All Channels",thmanyah 1
+https://s4.alajil24.com//thamnya_hd1/index.m3u8?token=33deae0f311e7ec34145ce17ed6c156c4009abd3-31d18ad79bc211f299df128373f9bc54-1774286723-1774275923&remote=188.72.41.13
+#EXTINF:-1 tvg-name="thmanyah 2" tvg-logo="https://i.ibb.co/hFYYCdGK/20250824000659.jpg" group-title="All Channels",thmanyah 2
+https://s4.alajil24.com//thamnya_sd2/index.m3u8?token=a49f25cda4b4c566897b16636e4ef09003eec925-8e9d77edd789b12ec60ce900bc49df6e-1774286781-1774275981&remote=188.72.41.13
+#EXTINF:-1 tvg-name="thmanyah 3" tvg-logo="https://i.ibb.co/hFYYCdGK/20250824000659.jpg" group-title="All Channels",thmanyah 3
+https://s4.alajil24.com//thamnya_HD3/index.m3u8?token=1ab5d0556930dca057d5b29cc40cf8b64344dd32-316aa6295ffe7d88c74348871ee38789-1774286848-1774276048&remote=188.72.41.13
+#EXTINF:-1 tvg-name="Alwan 1" tvg-logo="https://imgbb.com/"><img src="https://i.ibb.co/nN3B2kwr/images-5.jpg" group-title="All Channels",Alwan 1
+https://s3.alajil24.com//alwan_sport1/index.m3u8?token=7a045698d0d5e398180291ac82e6c50ff62e9a7d-e8259ca91cec55f24d442e05db7c3d97-1774286178-1774275378&remote=188.72.41.13
+#EXTINF:-1 tvg-name="Alwan 2" tvg-logo="https://i.ibb.co/nN3B2kwr/images-5.jpg" group-title="All Channels",Alwan 2
+https://s3.alajil24.com//alwan_sport2/index.m3u8?token=2f172275677ba6e1a256bed87c350c21a1d3a24b-35ee38f06d4795d1397c90d70403536f-1774286274-1774275474&remote=188.72.41.13
+#EXTINF:-1 tvg-name="Alwan 3" tvg-logo="https://i.ibb.co/nN3B2kwr/images-5.jpg" group-title="All Channels",Alwan 3
+https://s3.alajil24.com//alwan_sport3/index.m3u8?token=9a2216189c8a98975dde7b79d4bdfdad01d95094-beaa7e78d09541033c92d8acc69f0c93-1774286321-1774275521&remote=188.72.41.13
+#EXTINF:-1 tvg-name="Alwan 4" tvg-logo="https://i.ibb.co/nN3B2kwr/images-5.jpg" group-title="All Channels",Alwan 4
+https://s3.alajil24.com//alwan_sport4/index.m3u8?token=882fe9f9875e9ad6c1d04a666d8e2f1b3db10277-0786b7e746f024e972776d7aa0237401-1774286398-1774275598&remote=188.72.41.13
+#EXTINF:-1 tvg-name="Alwan 5" tvg-logo="https://i.ibb.co/nN3B2kwr/images-5.jpg" group-title="All Channels",Alwan 5
+https://s3.alajil24.com//alwan_sport5/index.m3u8?token=577270216cc178f104a8057cc59985a24c1923ba-64dd8fad13187f4758130d40b2909ffb-1774286452-1774275652&remote=188.72.41.13
